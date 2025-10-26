@@ -52,6 +52,10 @@ public class Disciplina {
         this.p2 = p2;
     }
 
+    public void setEstrategia(MediaStrategy estrategia){
+        this.estrategia = estrategia;
+    }
+
     public double getMedia() {
         return media;
     }

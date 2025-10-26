@@ -2,6 +2,7 @@ package app;
 
 import model.Disciplina;
 import strategy.Aritmetica;
+import strategy.Geometrica;
 import strategy.MediaStrategy;
 
 public class Main {
@@ -15,10 +16,15 @@ public class Main {
         d.setP2(5);
         d.calcularMedia();
 
+        System.out.println("=== MÉDIA ARITMÉTICA ===");
         System.out.printf("P1: %.2f  P2: %.2f  Média: %.2f  Situação: %s%n",
                 d.getP1(), d.getP2(), d.getMedia(), d.getSituacao());
 
-        // Para testar com Média Geométrica, troque:
-        // MediaStrategy estrategia = new Geometrica();
+        d.setEstrategia(new Geometrica());
+        d.calcularMedia();
+
+        System.out.println("=== MÉDIA GEOMÉTRICA ===");
+        System.out.printf("P1: %.2f  P2: %.2f  Média: %.2f  Situação: %s%n",
+                d.getP1(), d.getP2(), d.getMedia(), d.getSituacao());
     }
 }
